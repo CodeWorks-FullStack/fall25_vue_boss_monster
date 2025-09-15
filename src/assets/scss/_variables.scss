@@ -6,7 +6,7 @@ $theme-colors: (
   "success": #198754,
   "info": #0ccaf0,
   "warning": #ffc105,
-  "danger": #dc3545,
+  "danger": #ff0019,
   "dark": #212529,
   "light": #f8f9fa,
   "body-bg": #fff,
@@ -16,7 +16,7 @@ $theme-colors: (
   "blue": $blue,
   "indigo":$indigo,
   "purple":$purple,
-  "pink":$pink,
+  "pink": rgb(255, 0, 230),
   "red": $red,
   "orange": $orange,
   "yellow": $yellow,
@@ -26,4 +26,5 @@ $theme-colors: (
   // Custom colors
   "codeworks": #141d2b,
   "vue": #42b883,
+  "boss-monster": rgb(44, 255, 44)
 );
